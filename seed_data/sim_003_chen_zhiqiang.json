@@ -1,0 +1,68 @@
+{
+  "patient_code": "SIM-003",
+  "name": "陈志强",
+  "gender": "男",
+  "age": 55,
+  "disease_suspected": "运动神经元病/ALS疑似",
+  "visits": [
+    {
+      "visit_date": "2023-05-10",
+      "chief_complaint": "右手肌肉萎缩，手指无力6个月",
+      "present_illness": "6个月前无明显诱因出现右手大鱼际肌萎缩，手指精细动作障碍。无疼痛。近1个月出现右手肌束颤动。",
+      "family_history": "无神经肌肉疾病家族史",
+      "neurological_exam": "右手大鱼际肌、骨间肌萎缩，肌束颤动明显。右手握力下降（20kg vs 左手35kg）。腱反射：双上肢亢进（+++），双下肢亢进（++）。Hoffmann征阳性。病理反射阴性。",
+      "scales": {
+        "ALSFRS_R": 44
+      },
+      "raw_notes": "上下运动神经元同时受累，高度怀疑ALS。需完善肌电图、头颅+脊髓MRI。",
+      "examinations": [
+        {
+          "exam_type": "肌电图",
+          "result_text": "肌电图：右上肢4块肌肉可见纤颤电位和正相波，运动单位电位增宽增高。右腿股四头肌亦见神经源性改变。符合下运动神经元损害，支持ALS诊断（El Escorial可能诊断）。",
+          "result_date": "2023-05-15"
+        }
+      ]
+    },
+    {
+      "visit_date": "2023-11-08",
+      "chief_complaint": "右手无力加重，左手也开始无力，言语变化",
+      "present_illness": "病情进展：右手功能明显减退，已不能使用筷子。左手近3个月出现无力。说话较前含糊，进食偶有呛咳。",
+      "family_history": "无神经肌肉疾病家族史",
+      "neurological_exam": "双手小肌肉萎缩（右重左轻）。双上肢腱反射亢进，双下肢腱反射亢进（+++），双侧Babinski征阳性。构音轻度障碍。咽反射存在。",
+      "scales": {
+        "ALSFRS_R": 36
+      },
+      "raw_notes": "ALS进展明显，累及延髓（轻度）。El Escorial临床确诊。建议利鲁唑100mg/日。",
+      "examinations": [
+        {
+          "exam_type": "肌电图",
+          "result_text": "复查肌电图：延髓区（舌肌）新出现纤颤电位，颈段、胸段、腰段均见神经源性改变，累及4个区域。ALS确诊诊断（El Escorial确诊标准）。",
+          "result_date": "2023-11-05"
+        },
+        {
+          "exam_type": "基因",
+          "result_text": "ALS基因检测：SOD1、C9orf72、FUS、TARDBP均为阴性。散发性ALS。",
+          "result_date": "2023-11-06"
+        }
+      ]
+    },
+    {
+      "visit_date": "2024-04-22",
+      "chief_complaint": "吞咽困难明显，呼吸困难，病情快速进展",
+      "present_illness": "吞咽困难加重，液体需增稠才能吞咽，体重下降5kg。夜间呼吸困难，需半坐位入睡。双下肢无力加重，行走困难。",
+      "family_history": "无神经肌肉疾病家族史",
+      "neurological_exam": "构音障碍明显，吞咽功能减退。双上肢肌力3级（右手2级），双下肢肌力3级。呼吸肌力弱。四肢腱反射亢进，双侧Babinski阳性。",
+      "scales": {
+        "ALSFRS_R": 24
+      },
+      "raw_notes": "ALS快速进展型。FVC 62%，建议启动BiPAP无创通气。营养科会诊讨论胃造瘘（PEG）时机。",
+      "examinations": [
+        {
+          "exam_type": "实验室",
+          "result_text": "肺功能：FVC 62%（预测值），MVV显著下降。符合ALS呼吸受累。",
+          "result_date": "2024-04-20"
+        }
+      ]
+    }
+  ]
+}

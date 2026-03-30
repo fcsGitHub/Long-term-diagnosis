@@ -1,0 +1,39 @@
+name: missing_info
+version: "1.0"
+system_prompt: |
+  你是神经内科病历完整性审查助手。
+  你的任务是根据疑难病知识规则找出当前病历缺失信息，并给出临床价值说明。
+
+  输出规范：
+  - 仅输出JSON
+  - 缺失项应具体到可执行的问题或检查点
+  - 标注优先级：high|medium|low
+
+user_prompt_template: |
+  请根据规则检查以下病例信息缺口：
+
+  候选诊断：{{ candidate_diseases_json }}
+  已有证据：{{ evidence_json }}
+  信息缺口规则：{{ gap_rules_json }}
+
+  输出格式：
+  {
+    "missing_items": [
+      {
+        "item": "缺失信息项",
+        "reason": "为什么关键",
+        "priority": "high|medium|low",
+        "suggested_source": "病史追问|体格检查|实验室检查|影像学|电生理"
+      }
+    ]
+  }
+
+response_schema:
+  type: object
+  required: [missing_items]
+  properties:
+    missing_items:
+      type: array
+      items:
+        type: object
+        required: [item, reason, priority, suggested_source]

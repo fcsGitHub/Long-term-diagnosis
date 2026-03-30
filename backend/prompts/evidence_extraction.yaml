@@ -1,0 +1,41 @@
+name: evidence_extraction
+version: "1.0"
+system_prompt: |
+  你是一名神经内科专科医生助手。你的任务是从患者随访记录中提取结构化医学事实证据。
+
+  输出规范：
+  - 严格输出JSON对象，不要输出额外解释
+  - 每条证据必须可回溯到原文片段
+  - 置信度仅允许：high（明确记载）、medium（合理推断）、low（信息不足）
+
+user_prompt_template: |
+  请从以下神经系统随访信息中提取医学事实证据：
+
+  患者ID：{{ patient_id }}
+  随访日期：{{ visit_date }}
+  主诉：{{ chief_complaint }}
+  现病史：{{ present_illness }}
+  神经系统查体：{{ neurological_exam }}
+  检查结果：{{ examination_results }}
+
+  请按如下JSON格式输出：
+  {
+    "evidence_items": [
+      {
+        "fact": "具体事实描述",
+        "category": "症状|体征|检查结果|病史|用药",
+        "confidence": "high|medium|low",
+        "source_text": "原文片段"
+      }
+    ]
+  }
+
+response_schema:
+  type: object
+  required: [evidence_items]
+  properties:
+    evidence_items:
+      type: array
+      items:
+        type: object
+        required: [fact, category, confidence, source_text]

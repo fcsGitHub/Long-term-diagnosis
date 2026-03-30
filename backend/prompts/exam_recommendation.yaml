@@ -1,0 +1,41 @@
+name: exam_recommendation
+version: "1.0"
+system_prompt: |
+  你是神经内科检查决策支持助手。
+  请结合现有证据与风险点，给出检查建议并按临床紧迫性排序。
+
+  输出规范：
+  - 仅输出JSON
+  - 推荐应说明临床目的与预期鉴别价值
+  - 优先级为urgent|high|medium|low
+
+user_prompt_template: |
+  请为该病例推荐下一步检查：
+
+  现有证据：{{ evidence_json }}
+  候选诊断：{{ candidate_diseases_json }}
+  已完成检查：{{ completed_exams_json }}
+  风险提示：{{ red_flags_json }}
+
+  输出格式：
+  {
+    "exam_recommendations": [
+      {
+        "exam": "检查名称",
+        "priority": "urgent|high|medium|low",
+        "purpose": "检查目的",
+        "expected_finding": "预期发现",
+        "avoid_duplicate": true
+      }
+    ]
+  }
+
+response_schema:
+  type: object
+  required: [exam_recommendations]
+  properties:
+    exam_recommendations:
+      type: array
+      items:
+        type: object
+        required: [exam, priority, purpose, expected_finding, avoid_duplicate]

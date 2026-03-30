@@ -1,0 +1,121 @@
+rules:
+  - id: "CR001"
+    type: "symptom_contradiction"
+    description: "同一患者在相近时间内报告相互矛盾的核心症状"
+    applies_to: ["all"]
+    trigger: "30天内同病程记录出现‘无震颤’与‘明显静止性震颤’"
+    recommendation: "复核病史与视频查体，标注症状波动原因"
+    severity: "medium"
+    example: "上次记录无震颤，本次记录有震颤但无新症状说明"
+
+  - id: "CR002"
+    type: "exam_inconsistency"
+    description: "影像或电生理结果与诊断结论严重不一致"
+    applies_to: ["all"]
+    trigger: "MRI提示明确压迫性脊髓病变但结论仍为ALS"
+    recommendation: "提示二次阅片并完善鉴别诊断"
+    severity: "high"
+
+  - id: "CR003"
+    type: "disease_course_mismatch"
+    description: "病程速度与目标疾病典型进展明显不符"
+    applies_to: ["帕金森病", "多系统萎缩", "进行性核上性麻痹"]
+    trigger: "帕金森病3个月内迅速卧床且无并发症解释"
+    recommendation: "排查非典型帕金森综合征或其他系统疾病"
+    severity: "high"
+
+  - id: "CR004"
+    type: "medication_response_conflict"
+    description: "药物反应记录相互冲突"
+    applies_to: ["帕金森病", "多系统萎缩", "进行性核上性麻痹"]
+    trigger: "同一治疗周期既记录‘左旋多巴显著有效’又记录‘完全无效’"
+    recommendation: "核对用药剂量、服药依从性与评估时点"
+    severity: "medium"
+
+  - id: "CR005"
+    type: "functional_scale_conflict"
+    description: "量表变化与文字描述矛盾"
+    applies_to: ["肌萎缩侧索硬化/ALS", "进行性延髓麻痹", "原发性侧索硬化"]
+    trigger: "ALSFRS-R分数上升但病程描述为明显恶化"
+    recommendation: "复核量表录入与时间戳"
+    severity: "medium"
+
+  - id: "CR006"
+    type: "neurological_sign_conflict"
+    description: "体征前后记录无法自洽"
+    applies_to: ["all"]
+    trigger: "同次查体既记录Babinski阴性又记录双侧阳性"
+    recommendation: "触发查体记录质控"
+    severity: "medium"
+
+  - id: "CR007"
+    type: "lab_antibody_conflict"
+    description: "关键抗体结果与诊断分型不一致"
+    applies_to: ["多发性硬化", "视神经脊髓炎谱系疾病", "急性播散性脑脊髓炎"]
+    trigger: "AQP4-IgG持续阴性但长期按AQP4阳性NMOSD管理且无依据"
+    recommendation: "建议复核检测方法并评估MOGAD等替代诊断"
+    severity: "high"
+
+  - id: "CR008"
+    type: "time_sequence_conflict"
+    description: "事件时间顺序异常"
+    applies_to: ["all"]
+    trigger: "随访记录日期早于首次就诊日期"
+    recommendation: "修正时间轴并锁定关键事件"
+    severity: "low"
+
+  - id: "CR009"
+    type: "diagnostic_label_conflict"
+    description: "同次病历存在互斥诊断标签"
+    applies_to: ["多发性硬化", "视神经脊髓炎谱系疾病", "急性播散性脑脊髓炎"]
+    trigger: "同一就诊同时标记‘单相ADEM’与‘复发性MS’"
+    recommendation: "要求主诊医师确认主诊断与并存诊断"
+    severity: "high"
+
+  - id: "CR010"
+    type: "laterality_conflict"
+    description: "侧别记录冲突"
+    applies_to: ["all"]
+    trigger: "同病程同时记录‘右侧起病’与‘左侧起病’"
+    recommendation: "核对病史原文并统一结构化字段"
+    severity: "low"
+
+  - id: "CR011"
+    type: "red_flag_ignored"
+    description: "出现红旗征但诊疗计划未响应"
+    applies_to: ["all"]
+    trigger: "ALS患者FVC明显下降但无呼吸支持评估计划"
+    recommendation: "提示立即补充风险处置计划"
+    severity: "high"
+
+  - id: "CR012"
+    type: "cognitive_profile_conflict"
+    description: "认知模式与诊断类型不一致"
+    applies_to: ["阿尔茨海默病", "额颞叶痴呆"]
+    trigger: "FTD病例长期仅记录记忆受损而无行为/语言变化说明"
+    recommendation: "补充神经心理分域评估"
+    severity: "medium"
+
+  - id: "CR013"
+    type: "imaging_clinical_conflict"
+    description: "影像进展与临床进展背离且无解释"
+    applies_to: ["多发性硬化", "视神经脊髓炎谱系疾病"]
+    trigger: "MS连续MRI新增强化病灶但记录为完全稳定"
+    recommendation: "复核影像对比时间点并更新病情评估"
+    severity: "medium"
+
+  - id: "CR014"
+    type: "followup_goal_conflict"
+    description: "随访目标与诊断不匹配"
+    applies_to: ["all"]
+    trigger: "ALS随访仅记录UPDRS且未记录ALSFRS-R"
+    recommendation: "按疾病模板修正随访指标"
+    severity: "medium"
+
+  - id: "CR015"
+    type: "acute_chronic_conflict"
+    description: "急慢性病程描述矛盾"
+    applies_to: ["急性播散性脑脊髓炎", "多发性硬化", "视神经脊髓炎谱系疾病"]
+    trigger: "ADEM被描述为‘5年反复发作’且无重新分型说明"
+    recommendation: "评估是否应改诊为MS/NMOSD/MOGAD"
+    severity: "high"

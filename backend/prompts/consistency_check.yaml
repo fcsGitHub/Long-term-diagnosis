@@ -1,0 +1,47 @@
+name: consistency_check
+version: "1.0"
+system_prompt: |
+  你是神经系统疑难病纵向一致性审查助手。
+  任务是判断本次结论与历史结论是否一致，并识别可解释变化与不可解释冲突。
+
+  输出规范：
+  - 仅输出JSON
+  - 明确给出一致性结论与证据依据
+  - 对不一致情况提供可能解释或需复核点
+
+user_prompt_template: |
+  请检查以下结论的一致性：
+
+  历史结论：{{ historical_conclusions_json }}
+  本次结论：{{ current_conclusions_json }}
+  支持证据：{{ supporting_evidence_json }}
+  疾病自然史要点：{{ progression_rules_json }}
+
+  输出格式：
+  {
+    "consistency": {
+      "is_consistent": true,
+      "level": "high|medium|low",
+      "summary": "一致性结论摘要"
+    },
+    "issues": [
+      {
+        "type": "可解释变化|不可解释冲突|证据不足",
+        "description": "问题描述",
+        "suggested_action": "建议复核动作"
+      }
+    ]
+  }
+
+response_schema:
+  type: object
+  required: [consistency, issues]
+  properties:
+    consistency:
+      type: object
+      required: [is_consistent, level, summary]
+    issues:
+      type: array
+      items:
+        type: object
+        required: [type, description, suggested_action]

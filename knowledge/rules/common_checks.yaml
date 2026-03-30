@@ -1,0 +1,80 @@
+rules:
+  - id: "CC001"
+    type: "baseline_check"
+    description: "初诊神经退行性疾病建议完善头颅MRI"
+    applies_to: ["帕金森病", "多系统萎缩", "进行性核上性麻痹", "阿尔茨海默病", "额颞叶痴呆"]
+    trigger: "首次确诊前"
+    recommendation: "用于排除结构性或继发性病因"
+    severity: "medium"
+
+  - id: "CC002"
+    type: "followup_check"
+    description: "运动障碍患者建议定期量化运动功能"
+    applies_to: ["帕金森病", "多系统萎缩", "进行性核上性麻痹", "原发性侧索硬化"]
+    trigger: "每3-6个月"
+    recommendation: "帕金森谱系记录UPDRS，必要时步态量化"
+    severity: "medium"
+
+  - id: "CC003"
+    type: "followup_check"
+    description: "认知障碍患者建议定期认知筛查"
+    applies_to: ["阿尔茨海默病", "额颞叶痴呆"]
+    trigger: "每6-12个月"
+    recommendation: "记录MMSE/MoCA并关注分域变化"
+    severity: "medium"
+
+  - id: "CC004"
+    type: "safety_check"
+    description: "吞咽相关主诉应触发吞咽安全评估"
+    applies_to: ["all"]
+    trigger: "出现呛咳、进食困难或体重下降"
+    recommendation: "必要时转介营养与吞咽康复"
+    severity: "high"
+
+  - id: "CC005"
+    type: "respiratory_check"
+    description: "运动神经元病需定期呼吸功能评估"
+    applies_to: ["肌萎缩侧索硬化/ALS", "进行性延髓麻痹", "原发性侧索硬化"]
+    trigger: "每3-6个月"
+    recommendation: "包含FVC与夜间低通气筛查"
+    severity: "high"
+
+  - id: "CC006"
+    type: "immunology_check"
+    description: "疑似NMOSD应优先完成AQP4-IgG检测"
+    applies_to: ["视神经脊髓炎谱系疾病"]
+    trigger: "首次分型评估"
+    recommendation: "采用细胞法并结合临床与MRI解释"
+    severity: "high"
+
+  - id: "CC007"
+    type: "imaging_followup"
+    description: "MS/NMOSD活动期建议MRI复评"
+    applies_to: ["多发性硬化", "视神经脊髓炎谱系疾病"]
+    trigger: "复发后4-12周或治疗策略调整时"
+    recommendation: "比较新发病灶与强化活动"
+    severity: "medium"
+
+  - id: "CC008"
+    type: "autonomic_check"
+    description: "MSA患者每次随访建议评估体位性低血压"
+    applies_to: ["多系统萎缩"]
+    trigger: "每次门诊"
+    recommendation: "记录卧立位血压与症状影响"
+    severity: "medium"
+
+  - id: "CC009"
+    type: "fall_risk_check"
+    description: "PSP和晚期PD患者需跌倒风险筛查"
+    applies_to: ["进行性核上性麻痹", "帕金森病"]
+    trigger: "每次随访"
+    recommendation: "记录跌倒频率并优化家庭安全环境"
+    severity: "high"
+
+  - id: "CC010"
+    type: "nutrition_check"
+    description: "神经系统慢病随访建议记录体重与营养状态"
+    applies_to: ["all"]
+    trigger: "每1-3个月"
+    recommendation: "出现下降趋势时启动营养干预"
+    severity: "medium"

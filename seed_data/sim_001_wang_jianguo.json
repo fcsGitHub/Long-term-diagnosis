@@ -1,0 +1,78 @@
+{
+  "patient_code": "SIM-001",
+  "name": "王建国",
+  "gender": "男",
+  "age": 68,
+  "disease_suspected": "帕金森病疑似",
+  "visits": [
+    {
+      "visit_date": "2023-03-15",
+      "chief_complaint": "右手不自主颤抖3个月，行走变慢",
+      "present_illness": "患者3个月前无明显诱因出现右手静止性震颤，安静时明显，活动时减轻。行走速度较前明显减慢，步伐变小。无跌倒史。",
+      "family_history": "父亲有类似震颤症状，但未明确诊断",
+      "neurological_exam": "右手静止性震颤（4-5Hz），右侧肌张力轻度齿轮样增高，步态：小步态，转身迟缓。面部表情略减少。",
+      "scales": {
+        "UPDRS_III": 18,
+        "Hoehn_Yahr": 1.5
+      },
+      "raw_notes": "考虑帕金森病可能性大，建议完善头颅MRI及DAT-SPECT。暂不用药观察。",
+      "examinations": []
+    },
+    {
+      "visit_date": "2023-07-20",
+      "chief_complaint": "双手震颤，左手也出现症状，行走更困难",
+      "present_illness": "右手震颤较前加重，3个月前出现左手震颤，双侧均有静止性震颤。行走时有冻结步态。",
+      "family_history": "父亲有类似震颤症状，已故",
+      "neurological_exam": "双手静止性震颤，右侧重于左侧。双侧肌张力增高，齿轮样。步态：小步态，偶有冻结。",
+      "scales": {
+        "UPDRS_III": 28,
+        "Hoehn_Yahr": 2.0
+      },
+      "raw_notes": "帕金森病诊断明确，开始左旋多巴治疗，美多芭125mg tid。",
+      "examinations": [
+        {
+          "exam_type": "影像",
+          "result_text": "头颅MRI：基底节区未见明显异常，无显著萎缩。中脑黑质区信号正常。",
+          "result_date": "2023-07-18"
+        }
+      ]
+    },
+    {
+      "visit_date": "2024-01-10",
+      "chief_complaint": "药物效果良好，但出现异动症",
+      "present_illness": "服用左旋多巴后运动症状明显改善，但出现剂峰异动症（服药后1小时）。同时有便秘加重、嗅觉减退。",
+      "family_history": "父亲有类似震颤症状，已故",
+      "neurological_exam": "静息时震颤基本消失，服药后1小时出现舞蹈样异动。肌张力改善。",
+      "scales": {
+        "UPDRS_III": 12,
+        "Hoehn_Yahr": 2.0
+      },
+      "raw_notes": "加用金刚烷胺50mg bid改善异动症。注意监测异动症。",
+      "examinations": []
+    },
+    {
+      "visit_date": "2024-06-05",
+      "chief_complaint": "近期摔倒两次，平衡问题加重",
+      "present_illness": "近2个月出现平衡障碍，已摔倒2次。震颤较前减轻（可能与药物有关）。",
+      "family_history": "父亲有类似震颤症状，已故",
+      "neurological_exam": "静止性震颤轻微。姿势不稳，后退试验阳性。眼球运动正常。",
+      "scales": {
+        "UPDRS_III": 32,
+        "Hoehn_Yahr": 3.0
+      },
+      "raw_notes": "出现姿势反射障碍，需鉴别帕金森叠加综合征。建议复查MRI。",
+      "examinations": [
+        {
+          "exam_type": "影像",
+          "result_text": "头颅MRI：中脑轻度萎缩，脑桥正常。黑质区信号减低。与2023年7月MRI对比，中脑变化显著。",
+          "result_date": "2024-06-03"
+        },
+        {
+          "exam_type": "实验室",
+          "result_text": "血常规、生化正常。同型半胱氨酸升高（28μmol/L）。",
+          "result_date": "2024-06-03"
+        }
+      ]
+    }
+  ]
+}

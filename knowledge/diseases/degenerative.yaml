@@ -1,0 +1,186 @@
+category: "degenerative"
+category_name: "退行性疾病"
+reference_basis:
+  - "中国帕金森病诊断标准（2016）与治疗指南更新"
+  - "中国阿尔茨海默病痴呆诊疗指南（2020版）"
+
+diseases:
+  - disease_name: "帕金森病"
+    aliases: ["PD", "震颤麻痹"]
+    icd_code: "G20"
+    key_symptoms:
+      - name: "静止性震颤"
+        description: "休息时4-6Hz震颤，活动时减轻"
+        importance: "high"
+        body_parts: ["手", "下颌", "下肢"]
+      - name: "运动迟缓"
+        description: "动作启动困难、幅度变小、精细动作下降"
+        importance: "high"
+        body_parts: ["上肢", "下肢", "面部"]
+    key_examinations:
+      - name: "头颅MRI"
+        purpose: "排除继发性帕金森综合征"
+        timing: "首次就诊"
+      - name: "DAT-SPECT"
+        purpose: "评估纹状体多巴胺转运体功能"
+        timing: "诊断不明确时"
+    typical_progression:
+      early: "单侧起病，静止性震颤或动作缓慢"
+      middle: "双侧受累，步态减速，姿势反射受损"
+      late: "严重运动障碍，吞咽困难与认知下降风险增加"
+    differential_diagnoses:
+      - name: "多系统萎缩"
+        distinguishing_features: "早期明显自主神经功能障碍与小脑体征"
+      - name: "进行性核上性麻痹"
+        distinguishing_features: "垂直凝视障碍、早期跌倒、轴性强直突出"
+    red_flags:
+      - "快速进展（<1年出现重度功能障碍）"
+      - "对足量左旋多巴疗效差"
+    follow_up_focus:
+      - "UPDRS评分变化"
+      - "异动症与剂末现象"
+      - "非运动症状（睡眠、便秘、情绪、认知）"
+
+  - disease_name: "多系统萎缩"
+    aliases: ["MSA", "纹状体黑质变性"]
+    icd_code: "G90.3"
+    key_symptoms:
+      - name: "自主神经功能障碍"
+        description: "体位性低血压、尿潴留或尿失禁、便秘"
+        importance: "high"
+        body_parts: ["心血管", "泌尿系统", "胃肠道"]
+      - name: "帕金森综合征或小脑共济失调"
+        description: "动作迟缓僵硬明显，或步态共济失调"
+        importance: "high"
+        body_parts: ["四肢", "躯干"]
+    key_examinations:
+      - name: "头颅MRI"
+        purpose: "观察壳核萎缩、脑桥十字征等支持征象"
+        timing: "首次就诊"
+      - name: "卧立位血压监测"
+        purpose: "量化体位性低血压"
+        timing: "每次随访"
+    typical_progression:
+      early: "自主神经症状先行或与运动症状并行"
+      middle: "步态不稳、跌倒增多，日常生活能力下降"
+      late: "构音吞咽障碍明显，卧床风险增高"
+    differential_diagnoses:
+      - name: "帕金森病"
+        distinguishing_features: "MSA早期自主神经症状更重，对左旋多巴反应较差"
+      - name: "脊髓小脑性共济失调"
+        distinguishing_features: "遗传背景更突出，自主神经损害相对较轻"
+    red_flags:
+      - "早期重度体位性低血压"
+      - "早期吞咽或呼吸相关并发症"
+    follow_up_focus:
+      - "体位性血压与跌倒风险"
+      - "排尿功能与残余尿评估"
+      - "吞咽与呼吸安全"
+
+  - disease_name: "进行性核上性麻痹"
+    aliases: ["PSP", "Steele-Richardson-Olszewski综合征"]
+    icd_code: "G23.1"
+    key_symptoms:
+      - name: "垂直性眼球运动障碍"
+        description: "先表现为下视受限，后出现核上性凝视麻痹"
+        importance: "high"
+        body_parts: ["眼球运动系统"]
+      - name: "早期姿势不稳与后仰跌倒"
+        description: "病程早期即反复跌倒，轴性僵硬明显"
+        importance: "high"
+        body_parts: ["躯干", "下肢"]
+    key_examinations:
+      - name: "头颅MRI"
+        purpose: "观察中脑萎缩（蜂鸟征）"
+        timing: "首次就诊"
+      - name: "眼动检查"
+        purpose: "量化垂直扫视速度与幅度"
+        timing: "诊断与随访"
+    typical_progression:
+      early: "平衡障碍和眼动异常出现"
+      middle: "构音吞咽障碍、执行功能下降"
+      late: "活动严重受限，误吸与跌倒并发症增加"
+    differential_diagnoses:
+      - name: "帕金森病"
+        distinguishing_features: "PSP轴性症状和眼动异常更早更突出"
+      - name: "皮质基底节变性"
+        distinguishing_features: "CBD常见明显肢体失用和异己肢现象"
+    red_flags:
+      - "一年内反复后仰跌倒"
+      - "进行性吞咽障碍导致体重下降"
+    follow_up_focus:
+      - "跌倒频次与安全干预"
+      - "吞咽评估与营养状态"
+      - "认知与行为症状变化"
+
+  - disease_name: "阿尔茨海默病"
+    aliases: ["AD", "阿尔茨海默型痴呆"]
+    icd_code: "G30.9"
+    key_symptoms:
+      - name: "近事记忆减退"
+        description: "近期事件反复遗忘，提示与线索帮助有限"
+        importance: "high"
+        body_parts: ["认知功能"]
+      - name: "执行与定向功能下降"
+        description: "理财、服药、路径识别能力下降"
+        importance: "high"
+        body_parts: ["认知功能"]
+    key_examinations:
+      - name: "MMSE/MoCA"
+        purpose: "认知基线与随访量化"
+        timing: "首次就诊及每6-12个月"
+      - name: "头颅MRI"
+        purpose: "评估海马萎缩并排除其他病因"
+        timing: "首次就诊"
+    typical_progression:
+      early: "以记忆障碍为主，日常复杂活动受损"
+      middle: "多认知域受损，生活需部分协助"
+      late: "全面依赖照护，行为心理症状增多"
+    differential_diagnoses:
+      - name: "额颞叶痴呆"
+        distinguishing_features: "FTD早期行为或语言异常更显著，记忆障碍可较轻"
+      - name: "血管性认知障碍"
+        distinguishing_features: "常有卒中史、阶梯样进展与影像学脑血管病证据"
+    red_flags:
+      - "短期内认知急剧恶化"
+      - "局灶神经系统体征明显"
+    follow_up_focus:
+      - "认知量表变化（MMSE/MoCA）"
+      - "日常生活能力（ADL/IADL）"
+      - "行为心理症状与照护负担"
+
+  - disease_name: "额颞叶痴呆"
+    aliases: ["FTD", "额颞叶变性"]
+    icd_code: "G31.0"
+    key_symptoms:
+      - name: "早期行为异常"
+        description: "去抑制、冷漠、同理心下降或刻板行为"
+        importance: "high"
+        body_parts: ["行为功能"]
+      - name: "进行性语言障碍"
+        description: "命名困难、语法受损或语义理解下降"
+        importance: "high"
+        body_parts: ["语言功能"]
+    key_examinations:
+      - name: "神经心理评估"
+        purpose: "区分行为变异型与原发进行性失语亚型"
+        timing: "首次就诊与年度复评"
+      - name: "头颅MRI/FDG-PET"
+        purpose: "识别额颞叶萎缩或低代谢分布"
+        timing: "诊断评估期"
+    typical_progression:
+      early: "行为或语言症状首发，社会功能受损"
+      middle: "执行功能和日常管理能力明显下降"
+      late: "广泛认知功能受损，全面依赖照护"
+    differential_diagnoses:
+      - name: "阿尔茨海默病"
+        distinguishing_features: "FTD早期记忆损害相对不突出，行为改变更明显"
+      - name: "精神障碍"
+        distinguishing_features: "FTD存在进行性神经认知衰退与结构影像改变"
+    red_flags:
+      - "中年起病且进展快"
+      - "合并明显运动神经元体征"
+    follow_up_focus:
+      - "行为症状风险管理"
+      - "语言与吞咽功能变化"
+      - "照护者支持与安全计划"

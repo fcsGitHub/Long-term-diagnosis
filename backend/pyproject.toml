@@ -1,0 +1,17 @@
+[project]
+name = "neuro-diagnosis-backend"
+version = "0.1.0"
+description = "神经系统疑难病辅助判读系统 - 后端服务"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]

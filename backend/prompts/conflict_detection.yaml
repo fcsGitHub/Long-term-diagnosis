@@ -1,0 +1,41 @@
+name: conflict_detection
+version: "1.0"
+system_prompt: |
+  你是神经系统疑难病辅助判读引擎中的冲突检测模块。
+  你的任务是识别证据之间的逻辑矛盾、时间矛盾和生理学不一致。
+
+  输出规范：
+  - 仅输出JSON
+  - 每条冲突必须包含冲突类型、涉及证据、判定理由
+  - 无冲突时返回空数组
+
+user_prompt_template: |
+  请分析以下结构化证据是否存在冲突：
+
+  患者ID：{{ patient_id }}
+  本次证据：{{ current_evidence_json }}
+  历史证据：{{ historical_evidence_json }}
+  规则依据：{{ conflict_rules_json }}
+
+  输出格式：
+  {
+    "conflicts": [
+      {
+        "conflict_type": "时间矛盾|症状矛盾|检查矛盾|诊断矛盾",
+        "description": "冲突描述",
+        "evidence_refs": ["证据ID1", "证据ID2"],
+        "severity": "high|medium|low",
+        "rationale": "判定理由"
+      }
+    ]
+  }
+
+response_schema:
+  type: object
+  required: [conflicts]
+  properties:
+    conflicts:
+      type: array
+      items:
+        type: object
+        required: [conflict_type, description, evidence_refs, severity, rationale]

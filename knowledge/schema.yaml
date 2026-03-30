@@ -1,0 +1,50 @@
+version: "1.0"
+language: "zh-CN"
+description: "神经内科结构化知识库数据结构定义（YAML）"
+
+entity_definitions:
+  disease:
+    required_fields:
+      - disease_name
+      - aliases
+      - icd_code
+      - key_symptoms
+      - key_examinations
+      - typical_progression
+      - differential_diagnoses
+      - red_flags
+      - follow_up_focus
+    symptom_fields:
+      - name
+      - description
+      - importance
+      - body_parts
+    examination_fields:
+      - name
+      - purpose
+      - timing
+    differential_fields:
+      - name
+      - distinguishing_features
+
+rule_definitions:
+  required_fields:
+    - id
+    - type
+    - description
+    - applies_to
+  optional_fields:
+    - trigger
+    - recommendation
+    - severity
+    - timeframe
+    - example
+
+constraints:
+  max_total_facts: 200
+  allowed_importance: ["high", "medium", "low"]
+  allowed_rule_severity: ["high", "medium", "low"]
+  disease_categories:
+    - degenerative
+    - demyelinating
+    - motor_neuron

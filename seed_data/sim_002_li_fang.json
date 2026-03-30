@@ -1,0 +1,69 @@
+{
+  "patient_code": "SIM-002",
+  "name": "李芳",
+  "gender": "女",
+  "age": 35,
+  "disease_suspected": "多发性硬化疑似",
+  "visits": [
+    {
+      "visit_date": "2022-09-05",
+      "chief_complaint": "右眼视力下降，左下肢麻木2周",
+      "present_illness": "2周前无明显诱因出现右眼视力下降、视物模糊，伴球后疼痛。同期左下肢麻木、刺痛感。无肢体无力。",
+      "family_history": null,
+      "neurological_exam": "右眼视力0.3（矫正），右侧RAPD阳性。左下肢音叉振动觉减退，腱反射活跃，Babinski征阴性。",
+      "scales": {
+        "EDSS": 2.0
+      },
+      "raw_notes": "临床孤立综合征，高度怀疑多发性硬化。完善头颅+脊髓MRI及VEP检查。",
+      "examinations": [
+        {
+          "exam_type": "影像",
+          "result_text": "头颅MRI：脑室旁及皮层下白质多发T2高信号病灶，部分垂直于侧脑室（Dawson手指）。颈髓MRI：C3-C4段T2高信号。符合多发性硬化MRI诊断标准。",
+          "result_date": "2022-09-07"
+        },
+        {
+          "exam_type": "实验室",
+          "result_text": "视觉诱发电位（VEP）：双侧P100潜伏期延长（右侧128ms，左侧116ms）。脑脊液：IgG指数升高（1.4），寡克隆带阳性（4条）。",
+          "result_date": "2022-09-08"
+        }
+      ]
+    },
+    {
+      "visit_date": "2023-02-20",
+      "chief_complaint": "症状部分缓解后再次复发，右侧肢体无力",
+      "present_illness": "上次发作后经激素治疗缓解，此次2周前出现右侧肢体无力，上肢力弱更明显，伴疲劳加重。",
+      "family_history": null,
+      "neurological_exam": "右上肢肌力4级，右下肢4+级。双侧腱反射亢进，双侧Babinski征阳性。",
+      "scales": {
+        "EDSS": 3.0
+      },
+      "raw_notes": "临床确诊多发性硬化（复发缓解型），开始β干扰素治疗。",
+      "examinations": [
+        {
+          "exam_type": "影像",
+          "result_text": "复查头颅MRI：原有病灶部分缩小，新出现2处强化病灶（提示活动性脱髓鞘）。",
+          "result_date": "2023-02-18"
+        }
+      ]
+    },
+    {
+      "visit_date": "2023-11-15",
+      "chief_complaint": "新发左侧面部麻木，MRI发现新病灶",
+      "present_illness": "1个月前出现左侧面部麻木，近1周出现认知减退（记忆力、注意力下降）。β干扰素期间有3次复发，效果不佳。",
+      "family_history": null,
+      "neurological_exam": "左侧面部感觉减退（V2区域）。MMSE 26分（较前下降3分）。轻度共济失调步态。",
+      "scales": {
+        "EDSS": 3.5,
+        "SDMT": 42
+      },
+      "raw_notes": "β干扰素疗效不佳，建议升级至那他珠单抗治疗。认知评估需进一步随访。",
+      "examinations": [
+        {
+          "exam_type": "影像",
+          "result_text": "头颅MRI：较2023年2月新增3处T2病灶，丘脑1处，皮层旁2处。T1黑洞1处（提示不可逆损伤）。",
+          "result_date": "2023-11-12"
+        }
+      ]
+    }
+  ]
+}

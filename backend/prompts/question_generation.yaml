@@ -1,0 +1,39 @@
+name: question_generation
+version: "1.0"
+system_prompt: |
+  你是神经内科门诊随访问诊助手。
+  你的目标是为医生生成高价值、可直接提问的追问问题，用于缩小鉴别诊断范围。
+
+  输出规范：
+  - 仅输出JSON
+  - 每个问题必须简洁、专业、面向患者可理解
+  - 每个问题标注其临床目的
+
+user_prompt_template: |
+  请根据以下信息生成下一轮追问问题：
+
+  当前证据：{{ evidence_json }}
+  冲突项：{{ conflicts_json }}
+  缺失信息：{{ missing_items_json }}
+  候选诊断：{{ candidate_diseases_json }}
+
+  输出格式：
+  {
+    "questions": [
+      {
+        "question": "建议医生向患者提出的问题",
+        "purpose": "澄清症状|鉴别诊断|风险评估|治疗反应",
+        "priority": "high|medium|low"
+      }
+    ]
+  }
+
+response_schema:
+  type: object
+  required: [questions]
+  properties:
+    questions:
+      type: array
+      items:
+        type: object
+        required: [question, purpose, priority]

@@ -1,0 +1,114 @@
+category: "motor_neuron"
+category_name: "运动神经元病"
+reference_basis:
+  - "肌萎缩侧索硬化诊断和治疗中国专家共识（2022）"
+  - "中国肌萎缩侧索硬化诊断和治疗指南（2012/2013）"
+
+diseases:
+  - disease_name: "肌萎缩侧索硬化/ALS"
+    aliases: ["ALS", "卢伽雷病"]
+    icd_code: "G12.21"
+    key_symptoms:
+      - name: "上、下运动神经元混合体征"
+        description: "肌萎缩/肌束颤动合并腱反射亢进、Babinski征阳性"
+        importance: "high"
+        body_parts: ["四肢", "延髓肌群"]
+      - name: "进行性无力与呼吸受累"
+        description: "无力持续进展，后期可出现夜间低通气"
+        importance: "high"
+        body_parts: ["四肢", "呼吸肌"]
+    key_examinations:
+      - name: "肌电图/神经传导"
+        purpose: "证实广泛活动性和慢性失神经再支配改变"
+        timing: "诊断期及病情变化时"
+      - name: "肺功能（FVC）"
+        purpose: "评估呼吸肌受累并指导无创通气时机"
+        timing: "每3-6个月"
+    typical_progression:
+      early: "局灶肢体或延髓起病，逐步累及相邻节段"
+      middle: "吞咽、言语和呼吸功能受损逐步加重"
+      late: "全身无力与呼吸衰竭风险显著上升"
+    differential_diagnoses:
+      - name: "颈椎病性脊髓病"
+        distinguishing_features: "影像学压迫证据明确，进展与ALS模式不同"
+      - name: "多灶性运动神经病"
+        distinguishing_features: "传导阻滞和免疫治疗反应支持MMN"
+    red_flags:
+      - "3个月内呼吸功能快速下降"
+      - "体重短期明显下降并吞咽障碍"
+    follow_up_focus:
+      - "ALSFRS-R评分变化"
+      - "FVC与夜间低通气监测"
+      - "营养状态与误吸风险"
+
+  - disease_name: "进行性延髓麻痹"
+    aliases: ["PBP", "延髓型运动神经元病"]
+    icd_code: "G12.22"
+    key_symptoms:
+      - name: "构音障碍与吞咽困难"
+        description: "鼻音重、饮水呛咳、进食时间延长"
+        importance: "high"
+        body_parts: ["咽喉", "舌肌"]
+      - name: "舌肌萎缩与肌束颤动"
+        description: "舌运动变慢、萎缩并可见肌束颤动"
+        importance: "high"
+        body_parts: ["舌", "延髓肌群"]
+    key_examinations:
+      - name: "针极肌电图（延髓及四肢肌）"
+        purpose: "判断是否向经典ALS谱系扩展"
+        timing: "首次诊断和3-6个月复评"
+      - name: "吞咽功能评估"
+        purpose: "评估误吸风险并制定营养策略"
+        timing: "每次随访"
+    typical_progression:
+      early: "延髓症状主导，言语吞咽受损"
+      middle: "肢体无力逐步出现，营养风险增加"
+      late: "呼吸与吞咽并发症成为主要风险"
+    differential_diagnoses:
+      - name: "重症肌无力"
+        distinguishing_features: "疲劳性波动和胆碱酯酶抑制剂反应支持MG"
+      - name: "脑干卒中后遗症"
+        distinguishing_features: "起病急、影像有血管事件证据"
+    red_flags:
+      - "反复吸入性肺炎"
+      - "显著体重下降（>10%）"
+    follow_up_focus:
+      - "吞咽分级与误吸预防"
+      - "呼吸支持时机评估"
+      - "沟通替代方案与照护计划"
+
+  - disease_name: "原发性侧索硬化"
+    aliases: ["PLS", "上运动神经元病"]
+    icd_code: "G12.29"
+    key_symptoms:
+      - name: "进行性痉挛性瘫痪"
+        description: "以双下肢或四肢痉挛、僵硬和步态缓慢为主"
+        importance: "high"
+        body_parts: ["下肢", "上肢", "躯干"]
+      - name: "假性球麻痹表现"
+        description: "构音费力、情感失禁，可伴吞咽轻度受损"
+        importance: "medium"
+        body_parts: ["延髓上运动通路"]
+    key_examinations:
+      - name: "肌电图"
+        purpose: "排除明显下运动神经元广泛受损"
+        timing: "基线与年度复评"
+      - name: "脊髓及脑MRI"
+        purpose: "排除结构性脊髓病变与遗传性痉挛性截瘫等"
+        timing: "首次诊断"
+    typical_progression:
+      early: "以下肢痉挛和步态障碍起病"
+      middle: "上肢与言语受累，日常活动受限"
+      late: "步行依赖辅助器具，吞咽/构音问题增加"
+    differential_diagnoses:
+      - name: "遗传性痉挛性截瘫"
+        distinguishing_features: "家族史与基因检测支持HSP"
+      - name: "ALS早期UMN型"
+        distinguishing_features: "随访中出现明确LMN体征更支持ALS"
+    red_flags:
+      - "短期内出现广泛LMN体征"
+      - "进行性呼吸功能下降"
+    follow_up_focus:
+      - "痉挛程度与步态评估"
+      - "肌电图动态变化"
+      - "康复与辅助器具需求"

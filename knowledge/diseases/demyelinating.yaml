@@ -1,0 +1,114 @@
+category: "demyelinating"
+category_name: "脱髓鞘疾病"
+reference_basis:
+  - "中国多发性硬化诊断与治疗相关指南/共识"
+  - "中国视神经脊髓炎谱系疾病诊断与治疗指南（2021/2025更新）"
+
+diseases:
+  - disease_name: "多发性硬化"
+    aliases: ["MS", "复发缓解型多发性硬化"]
+    icd_code: "G35"
+    key_symptoms:
+      - name: "复发-缓解神经功能缺损"
+        description: "不同时间、不同部位出现视力下降、感觉异常或无力"
+        importance: "high"
+        body_parts: ["视神经", "脊髓", "脑干", "大脑白质"]
+      - name: "Uhthoff现象与疲劳"
+        description: "体温升高后症状短暂加重，慢性疲劳常见"
+        importance: "medium"
+        body_parts: ["全身"]
+    key_examinations:
+      - name: "头颅及脊髓MRI增强"
+        purpose: "评估病灶空间与时间多发性"
+        timing: "首次就诊与复发时"
+      - name: "脑脊液寡克隆带"
+        purpose: "支持中枢神经系统内免疫激活"
+        timing: "诊断分型时"
+    typical_progression:
+      early: "以复发缓解型为主，发作后部分恢复"
+      middle: "复发后残余功能缺损逐渐累积"
+      late: "部分患者进入继发进展期，步态与认知受累"
+    differential_diagnoses:
+      - name: "NMOSD"
+        distinguishing_features: "NMOSD常重度视神经炎/长节段脊髓炎，AQP4-IgG阳性"
+      - name: "MOG抗体相关疾病"
+        distinguishing_features: "常见皮质脑炎样或ADEM样表现，MOG-IgG阳性"
+    red_flags:
+      - "持续发热或系统性炎症证据"
+      - "病灶模式与临床表现严重不匹配"
+    follow_up_focus:
+      - "年复发率与EDSS评分"
+      - "DMT依从性与不良反应"
+      - "MRI新发/强化病灶"
+
+  - disease_name: "视神经脊髓炎谱系疾病"
+    aliases: ["NMOSD", "NMO谱系"]
+    icd_code: "G36.0"
+    key_symptoms:
+      - name: "重度视神经炎"
+        description: "急性视力显著下降，可双眼受累"
+        importance: "high"
+        body_parts: ["视神经"]
+      - name: "长节段横贯性脊髓炎"
+        description: "脊髓病变跨越≥3个椎体节段，常伴明显运动感觉与括约肌障碍"
+        importance: "high"
+        body_parts: ["脊髓"]
+    key_examinations:
+      - name: "AQP4-IgG检测（细胞法）"
+        purpose: "确立免疫学分型并指导长期治疗"
+        timing: "首次诊断评估"
+      - name: "视神经与脊髓MRI增强"
+        purpose: "识别活动性病灶和典型分布"
+        timing: "急性发作时"
+    typical_progression:
+      early: "以急性重症发作为主，恢复可不完全"
+      middle: "复发导致累积性视力和运动功能损害"
+      late: "反复复发后残障加重，需要长期免疫维持"
+    differential_diagnoses:
+      - name: "多发性硬化"
+        distinguishing_features: "NMOSD脊髓病灶更长、视神经受累更重，AQP4-IgG阳性支持"
+      - name: "ADEM"
+        distinguishing_features: "ADEM多为单相病程并常伴脑病表现"
+    red_flags:
+      - "急性期未及时激素冲击/血浆置换导致快速恶化"
+      - "复发预防治疗中断"
+    follow_up_focus:
+      - "复发间隔与致残变化"
+      - "免疫抑制相关感染风险"
+      - "视功能与脊髓功能量化"
+
+  - disease_name: "急性播散性脑脊髓炎"
+    aliases: ["ADEM", "急性播散性脱髓鞘脑脊髓炎"]
+    icd_code: "G04.0"
+    key_symptoms:
+      - name: "急性多灶神经功能缺损伴脑病"
+        description: "意识或行为改变伴局灶神经系统症状"
+        importance: "high"
+        body_parts: ["大脑", "脑干", "脊髓"]
+      - name: "感染/疫苗后发病"
+        description: "常在前驱感染后数天至数周出现"
+        importance: "medium"
+        body_parts: ["全身"]
+    key_examinations:
+      - name: "头颅MRI"
+        purpose: "识别双侧广泛白质病灶及深灰质受累"
+        timing: "急性期"
+      - name: "脑脊液检查"
+        purpose: "排除感染性脑炎并评估炎症活动"
+        timing: "急性期"
+    typical_progression:
+      early: "急性起病，症状进展较快"
+      middle: "激素治疗后多数逐步恢复"
+      late: "少数遗留认知或运动后遗症"
+    differential_diagnoses:
+      - name: "病毒性脑炎"
+        distinguishing_features: "感染证据更强，病原学检查阳性更常见"
+      - name: "NMOSD"
+        distinguishing_features: "NMOSD更易复发，AQP4-IgG可阳性"
+    red_flags:
+      - "意识障碍持续加重"
+      - "抗感染与免疫治疗反应均差"
+    follow_up_focus:
+      - "神经功能恢复轨迹"
+      - "激素减量过程与复燃风险"
+      - "认知与学习功能评估"

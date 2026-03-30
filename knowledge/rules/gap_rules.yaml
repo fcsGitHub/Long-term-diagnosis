@@ -1,0 +1,120 @@
+rules:
+  - id: "GR001"
+    type: "missing_followup_metric"
+    description: "帕金森病随访未记录UPDRS评分"
+    applies_to: ["帕金森病"]
+    trigger: "最近6个月无UPDRS记录"
+    recommendation: "下次门诊补做UPDRS并记录分项"
+    severity: "medium"
+
+  - id: "GR002"
+    type: "missing_followup_metric"
+    description: "ALS随访缺少ALSFRS-R"
+    applies_to: ["肌萎缩侧索硬化/ALS", "进行性延髓麻痹", "原发性侧索硬化"]
+    trigger: "最近3个月无ALSFRS-R"
+    recommendation: "补录ALSFRS-R用于病程评估"
+    severity: "high"
+
+  - id: "GR003"
+    type: "missing_exam_recheck"
+    description: "运动神经元病超过6个月未复查肌电图"
+    applies_to: ["肌萎缩侧索硬化/ALS", "进行性延髓麻痹", "原发性侧索硬化"]
+    trigger: "最近6个月无EMG"
+    recommendation: "建议复查EMG以评估进展与鉴别"
+    severity: "high"
+
+  - id: "GR004"
+    type: "missing_respiratory_assessment"
+    description: "ALS患者未定期评估呼吸功能"
+    applies_to: ["肌萎缩侧索硬化/ALS"]
+    trigger: "最近6个月无FVC或夜间通气评估"
+    recommendation: "补充肺功能与夜间低通气筛查"
+    severity: "high"
+
+  - id: "GR005"
+    type: "missing_imaging_baseline"
+    description: "MS患者无基线头颅/脊髓MRI增强"
+    applies_to: ["多发性硬化"]
+    trigger: "确诊后仍无标准基线MRI"
+    recommendation: "尽快完善基线MRI用于后续对比"
+    severity: "high"
+
+  - id: "GR006"
+    type: "missing_antibody_test"
+    description: "疑似NMOSD未检测AQP4-IgG"
+    applies_to: ["视神经脊髓炎谱系疾病"]
+    trigger: "诊断阶段未见AQP4-IgG结果"
+    recommendation: "优先安排细胞法AQP4-IgG检测"
+    severity: "high"
+
+  - id: "GR007"
+    type: "missing_relapse_documentation"
+    description: "脱髓鞘疾病发作未完整记录复发要素"
+    applies_to: ["多发性硬化", "视神经脊髓炎谱系疾病"]
+    trigger: "缺少起止时间、诱因、恢复程度任一字段"
+    recommendation: "补录复发结构化信息"
+    severity: "medium"
+
+  - id: "GR008"
+    type: "missing_cognition_scale"
+    description: "痴呆谱系患者未记录认知量表"
+    applies_to: ["阿尔茨海默病", "额颞叶痴呆"]
+    trigger: "最近12个月无MMSE/MoCA或等效评估"
+    recommendation: "补做认知量表与分域分析"
+    severity: "medium"
+
+  - id: "GR009"
+    type: "missing_adl_assessment"
+    description: "认知障碍患者缺少日常生活能力评估"
+    applies_to: ["阿尔茨海默病", "额颞叶痴呆"]
+    trigger: "最近12个月无ADL/IADL"
+    recommendation: "补录ADL/IADL用于照护分级"
+    severity: "medium"
+
+  - id: "GR010"
+    type: "missing_swallowing_assessment"
+    description: "延髓受累患者未进行吞咽风险评估"
+    applies_to: ["进行性延髓麻痹", "肌萎缩侧索硬化/ALS", "进行性核上性麻痹"]
+    trigger: "出现呛咳或体重下降但无吞咽评估"
+    recommendation: "安排吞咽评估并制定营养路径"
+    severity: "high"
+
+  - id: "GR011"
+    type: "missing_autonomic_monitoring"
+    description: "MSA患者缺少体位血压与泌尿功能追踪"
+    applies_to: ["多系统萎缩"]
+    trigger: "最近3个月未记录卧立位血压或排尿评估"
+    recommendation: "补充自主神经功能随访指标"
+    severity: "medium"
+
+  - id: "GR012"
+    type: "missing_fall_risk_assessment"
+    description: "PSP患者未记录跌倒风险"
+    applies_to: ["进行性核上性麻痹"]
+    trigger: "最近3个月无跌倒频次或步态安全记录"
+    recommendation: "补录跌倒风险并实施防跌倒干预"
+    severity: "high"
+
+  - id: "GR013"
+    type: "missing_weight_trend"
+    description: "ALS/NMOSD重症患者缺少体重趋势"
+    applies_to: ["肌萎缩侧索硬化/ALS", "视神经脊髓炎谱系疾病"]
+    trigger: "连续2次随访无体重记录"
+    recommendation: "纳入体重与营养风险监测"
+    severity: "medium"
+
+  - id: "GR014"
+    type: "missing_medication_adherence"
+    description: "长期维持治疗患者缺少依从性记录"
+    applies_to: ["all"]
+    trigger: "连续2次随访无依从性字段"
+    recommendation: "补录服药依从性与停药原因"
+    severity: "medium"
+
+  - id: "GR015"
+    type: "missing_caregiver_support_plan"
+    description: "中晚期神经退行性疾病无照护支持计划"
+    applies_to: ["阿尔茨海默病", "额颞叶痴呆", "肌萎缩侧索硬化/ALS", "帕金森病"]
+    trigger: "功能依赖增加但无照护者教育/支持记录"
+    recommendation: "建立照护计划与紧急预案"
+    severity: "medium"
